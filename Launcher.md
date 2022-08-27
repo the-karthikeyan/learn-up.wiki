@@ -1,6 +1,6 @@
 # Welcome to the learn-up wiki!
 
 
-* Circuit Breaker
+* [[Circuit Breaker]]
 * Sticky Sessions
 * Invisibility Timeout
